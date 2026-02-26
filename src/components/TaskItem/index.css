@@ -1,0 +1,23 @@
+.task-item {
+  max-width: 700px;
+  margin: 10px auto;
+  background-color: #d3d9dd;
+  padding: 15px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-name {
+  font-size: 18px;
+  margin: 0;
+}
+
+.delete-btn {
+  background-color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
